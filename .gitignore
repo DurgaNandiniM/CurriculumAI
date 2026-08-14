@@ -1,0 +1,13 @@
+venv/
+uploads/
+__pycache__/
+*.pyc
+
+.env
+.streamlit/secrets.toml
+
+.vscode/
+
+# Project documents
+*.pptx
+*.docx
